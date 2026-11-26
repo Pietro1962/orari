@@ -6999,7 +6999,7 @@
         "color": "#6b21a8",
         "data": "2026-12-15",
         "giorno": "Martedì",
-        "orario": "14:00 - 16:00",
+        "orario": "14:00 - 17:00",
         "materia": "ENGLISH FOR DATA SCIENCE",
         "docente": "CIMAROSTI ROBERTA",
         "aula": "EP5 (Cubo 1D)"
@@ -7033,21 +7033,6 @@
         "materia": "DEMOGRAFIA COMPUTAZIONALE",
         "docente": "STRANGES MANUELA",
         "aula": "Laboratorio didattico Informatica 3 (Cubo 3D)"
-    },
-    {
-        "sheet": "DSSA I",
-        "cdl_code": "DSSA",
-        "cdl_name": "CdL Magistrale in Data Science per le Strategie Aziendali",
-        "cdl_type": "Magistrale",
-        "year_order": 1,
-        "anno": "1° anno",
-        "color": "#6b21a8",
-        "data": "2026-12-16",
-        "giorno": "Mercoledì",
-        "orario": "14:00 - 16:00",
-        "materia": "ENGLISH FOR DATA SCIENCE",
-        "docente": "CIMAROSTI ROBERTA",
-        "aula": "EP5 (Cubo 1D)"
     },
     {
         "sheet": "DSSA I",
